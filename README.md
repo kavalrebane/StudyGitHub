@@ -11,3 +11,6 @@ See on minu harjutusprojekt GitHubi, harude ja pull request'ide tööpõhimõtet
 2. Muuda vajalikke faile arvutis tekstiredaktoriga.
 3. Salvesta muudatused, tee commit ja saada need GitHubi.
 
+## Piirangud
+See on õppeprojekt ja sisaldab ainult näidisteksti, mitte päris tarkvarakoodi.
+
