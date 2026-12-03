@@ -14,3 +14,5 @@ See on minu harjutusprojekt GitHubi, harude ja pull request'ide tööpõhimõtet
 ## Piirangud
 See on õppeprojekt ja sisaldab ainult näidisteksti, mitte päris tarkvarakoodi.
 
+1. Ava projekti hoidla GitHub.com-is ja vaata faili README.md.
+
